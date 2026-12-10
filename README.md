@@ -1,26 +1,22 @@
 # Call Center MIS Dashboard in Excel
 
-An Excel management information system (MIS) dashboard for reviewing agent workload and customer activity. It brings shift-level working time, call volume, and break time into one reporting workbook.
+A macro-enabled Excel management information system (MIS) dashboard for reviewing call center workload and customer activity. It consolidates break, efficiency, and call performance data into a summary sheet and two PivotCharts.
 
-![Dashboard preview showing working hours and customer-active share for eight sample agents](assets/dashboard-preview.png)
+![Preview of working hours and customer activity using the workbook's synthetic data](assets/dashboard-preview.png)
 
-[Download the Excel demo](Excel_MIS_Dashboard_Demo.xlsx)
-
-## What the dashboard shows
-
-| Metric | How it is calculated |
-| --- | --- |
-| Working hours by agent | Sum of working hours across the agent’s shifts |
-| Customer-active share | Total customer-active hours divided by total working hours for each agent |
-| Attended calls | Total calls attended across the shifts in the demo |
-| Break hours | Shift-level break duration available in the Summary sheet |
+[Download the macro-enabled Excel workbook](Excel_MIS_Project1.xlsm?raw=true)
 
 ## Explore the workbook
 
-1. Download the workbook and open it in Microsoft Excel. The **Dashboard** sheet opens first.
-2. Compare the two charts to see which agents worked similar hours and how much of that time they spent active with customers.
-3. Open **Summary** to filter the underlying shift records or edit the sample values. The dashboard formulas and charts update when the existing rows change.
+1. Download the workbook and open it in the desktop version of Microsoft Excel. Review the file and follow Excel's prompts if you choose to enable its VBA macros.
+2. Open **Sheet1**, the dashboard tab. Use the show/hide controls to toggle the charts and the spinner controls to adjust the PivotTable reports.
+3. Open **Summary** to see the consolidated data and formulas. The **Break**, **Efficiency**, and **Overall Performance** sheets contain the underlying sample records.
 
-The original project organized break, efficiency, and call-performance data into separate sheets, consolidated them into a summary, and used PivotTables and charts for working hours and customer activity. This portfolio demo recreates those two chart views with Excel formulas and 40 synthetic shift records. It uses a macro-free workbook.
+| Dashboard view | Measure |
+| --- | --- |
+| Working hours | Total working time per agent across the underlying records |
+| Customer activity | Sum of the source field `Active With Cust.` per agent, as displayed by the original PivotTable |
+
+The workbook retains the original VBA project, PivotTables, PivotCharts, and controls. The public workbook uses synthetic agent identifiers and performance values.
 
 **Portfolio project by Arunaday Gupta**
